@@ -1,7 +1,5 @@
 > Technical and functional reference for this repository. The project is **pre-alpha**: do not use it with real patient data until testing, security review and each clinic's legal adaptation are complete.
 
-Spanish version: [Wiki.md](Wiki.md).
-
 ## Contents
 
 - [Purpose and scope](#purpose-and-scope)
